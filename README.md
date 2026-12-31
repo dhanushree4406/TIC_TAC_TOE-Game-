@@ -26,3 +26,6 @@ An interactive game with automatic winner and draw detection.
   **👩‍💻 Developed By: Dhanushree N A**
   
   Full Stack Developer | Software Development Enthusiast
+
+  <img width="469" height="556" alt="Screenshot 2026-12-31 115328" src="https://github.com/user-attachments/assets/bcad4637-974b-4a86-b652-635a18207a20" />
+
